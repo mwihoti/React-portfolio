@@ -9,13 +9,13 @@ const nextConfig = {
       {
         source: '/:path*',
         has: [{ type: 'host', value: 'mwihoti-portfolio.vercel.app' }],
-        destination: 'https://danielmwihoti.site/:path*',
+        destination: 'https://www.danielmwihoti.site/:path*',
         permanent: true,
       },
       {
         source: '/:path*',
         has: [{ type: 'host', value: 'danieled-portfolio.vercel.app' }],
-        destination: 'https://danielmwihoti.site/:path*',
+        destination: 'https://www.danielmwihoti.site/:path*',
         permanent: true,
       },
     ];

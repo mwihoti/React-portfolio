@@ -1,7 +1,7 @@
 // Single source of truth for site-wide constants. Import these instead of
 // hardcoding URLs, contact details, or stats in components.
 
-export const SITE_URL = 'https://danielmwihoti.site';
+export const SITE_URL = 'https://www.danielmwihoti.site';
 export const SITE_NAME = 'Daniel Mwihoti — Portfolio';
 
 export const EMAIL = 'danielmwihoti@gmail.com';
