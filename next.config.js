@@ -3,13 +3,19 @@ const nextConfig = {
   reactStrictMode: true,
   async redirects() {
     return [
-      // Consolidate the legacy alias onto the canonical domain so search
-      // engines index one site. Only fires if the old domain is an alias
-      // of this same Vercel project.
+      // Consolidate every legacy alias onto the canonical custom domain so
+      // search engines index one site. Each only fires if that host is
+      // configured as an alias of this same Vercel project.
       {
         source: '/:path*',
         has: [{ type: 'host', value: 'mwihoti-portfolio.vercel.app' }],
-        destination: 'https://danieled-portfolio.vercel.app/:path*',
+        destination: 'https://danielmwihoti.site/:path*',
+        permanent: true,
+      },
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'danieled-portfolio.vercel.app' }],
+        destination: 'https://danielmwihoti.site/:path*',
         permanent: true,
       },
     ];

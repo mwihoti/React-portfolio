@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { FaGithub, FaLinkedin, FaArrowRight } from 'react-icons/fa';
+import { FaXTwitter } from 'react-icons/fa6';
 import { SITE_URL, GITHUB_URL, X_URL } from '../../src/data/site';
 import { getAllPosts, formatPostDate } from '../../src/lib/posts';
 import { externalArticles } from '../../src/data/articles';
@@ -42,6 +43,13 @@ export const metadata = {
     images: ['/og-image.jpg'],
   },
 };
+
+// Icon for the platform an external article lives on (see `source` in
+// src/data/articles.js).
+function SourceIcon({ source }) {
+  const Icon = source === 'X' ? FaXTwitter : FaGithub;
+  return <Icon className="h-3.5 w-3.5" aria-hidden="true" />;
+}
 
 function Tags({ tags }) {
   return (
@@ -123,7 +131,7 @@ export default function WritingPage() {
                 <Tags tags={article.tags} />
                 <div className="mt-5 flex flex-wrap gap-6">
                   <a href={article.href} target="_blank" rel="noopener noreferrer" className="link-arrow">
-                    <FaGithub className="h-3.5 w-3.5" aria-hidden="true" /> Read on GitHub
+                    <SourceIcon source={article.source} /> Read on {article.source}
                   </a>
                   {article.linkedin && (
                     <a
