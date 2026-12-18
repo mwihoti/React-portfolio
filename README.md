@@ -1,6 +1,6 @@
 # Daniel Mwihoti — Portfolio
 
-Personal portfolio at [danieled-portfolio.vercel.app](https://danieled-portfolio.vercel.app).
+Personal portfolio at [www.danielmwihoti.site](https://www.danielmwihoti.site).
 
 Built with **Next.js 14 (App Router)**, **Tailwind CSS**, and **Framer Motion**. Includes an AI chatbot (Groq / LLaMA 3.3 via a server route), a Cal.com booking embed, an EmailJS contact form, and a `/writing` page.
 

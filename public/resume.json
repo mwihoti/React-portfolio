@@ -4,7 +4,7 @@
     "name": "Daniel Edward Mwihoti",
     "label": "Software Developer | Full-Stack Engineer | Blockchain & AI Developer",
     "email": "danielmwihoti@gmail.com",
-    "url": "https://danieled-portfolio.vercel.app",
+    "url": "https://www.danielmwihoti.site",
     "summary": "Software Developer with 3+ years of experience building full-stack web applications, blockchain systems, and AI automation tools for remote teams worldwide. Skilled across the modern stack — TypeScript, React, Next.js, Node.js, Python, Rust, and PostgreSQL — with deep, hands-on expertise in smart contracts, wallet infrastructure, and AI agent development. Open-source contributor to five major ecosystem projects including Payjoin (rust-payjoin), IntersectMBO (Cardano), the Cardano Foundation, rust-bitcoin, and the Stacks explorer. 20+ products delivered, 6+ deployed live. Open to freelance contracts and remote roles worldwide.",
     "location": {
       "city": "Nairobi",
@@ -164,7 +164,7 @@
     { "language": "Swahili", "fluency": "Native speaker" }
   ],
   "meta": {
-    "canonical": "https://danieled-portfolio.vercel.app/resume.json",
+    "canonical": "https://www.danielmwihoti.site/resume.json",
     "lastModified": "2026-07-30"
   }
 }

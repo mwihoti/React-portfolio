@@ -55,7 +55,7 @@ export default function WritingPreview({ posts = [] }) {
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-muted">{post.summary}</p>
               <p className={`link-arrow mt-auto pt-5 group-hover:underline ${UNDERLINE_FOCUS}`}>
-                {post.external ? 'Read on GitHub' : 'Read the post'}{' '}
+                {post.external ? `Read on ${post.source}` : 'Read the post'}{' '}
                 <FaArrowRight className="arrow-nudge h-3 w-3" aria-hidden="true" />
               </p>
             </StaggerItem>

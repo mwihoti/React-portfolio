@@ -15,10 +15,10 @@ Key facts:
 
 ## Profile
 
-- [Portfolio](https://danieled-portfolio.vercel.app): Home page — skills, experience, projects, contact
-- [Resume (HTML)](https://danieled-portfolio.vercel.app/resume.html): Printable resume
-- [Resume (JSON Resume schema)](https://danieled-portfolio.vercel.app/resume.json): Machine-readable resume for parsers and hiring agents
-- [Writing](https://danieled-portfolio.vercel.app/writing): Essays and build logs
+- [Portfolio](https://www.danielmwihoti.site): Home page — skills, experience, projects, contact
+- [Resume (HTML)](https://www.danielmwihoti.site/resume.html): Printable resume
+- [Resume (JSON Resume schema)](https://www.danielmwihoti.site/resume.json): Machine-readable resume for parsers and hiring agents
+- [Writing](https://www.danielmwihoti.site/writing): Essays and build logs
 - [GitHub](https://github.com/mwihoti): Code and open-source contributions
 - [LinkedIn](https://www.linkedin.com/in/daniel-mwihoti-3aaa652b9/): Professional profile
 
